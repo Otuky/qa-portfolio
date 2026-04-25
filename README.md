@@ -1,75 +1,42 @@
-# QA Engineering Portfolio
+# 🚀 QA Engineering Portfolio – Otuekong Nkwa > 💼 Open to QA opportunities in Europe with visa sponsorship  
 
-Hi, I’m **Otuekong Nkwa**, a QA Engineer with 3+ years of experience testing SaaS products across web and mobile environments.
-
-This portfolio shows how I approach software testing, including:
-
-- Manual testing
-- Regression testing
-- API testing with Postman
-- Bug reporting
-- Basic automation with Selenium
-- High-risk user flow validation
-
-> Note: All examples in this portfolio are NDA-safe and use sample data only. No private company information, internal screenshots, credentials, or unreleased product details are included.
+QA Engineer with 3+ years of experience testing SaaS products, focused on product quality, stability, and real user experience.
 
 ---
 
-## About Me
+## 🧰 Tech Stack & Tools
 
-I focus on helping teams ship stable, user-friendly products by testing beyond the happy path.
-
-My QA approach includes:
-
-- Understanding real user behavior
-- Identifying high-impact risks early
-- Writing clear bug reports developers can act on
-- Validating fixes before release
-- Testing business-critical flows such as authentication, billing, settings, and integrations
+![Manual Testing](https://img.shields.io/badge/Manual%20Testing-Expert-blue)
+![API Testing](https://img.shields.io/badge/API%20Testing-Postman-orange)
+![Automation](https://img.shields.io/badge/Automation-Selenium-green)
+![Bug Tracking](https://img.shields.io/badge/Tools-Jira%20%7C%20Notion-yellow)
+![Monitoring](https://img.shields.io/badge/Monitoring-Sentry-red)
 
 ---
 
-## Tools & Skills
+## 📌 What This Portfolio Shows
 
-### Testing
-- Manual Testing
-- Exploratory Testing
-- Regression Testing
-- Smoke Testing
-- Sanity Testing
-- UI/UX Testing
-- Cross-browser Testing
-- Mobile Web Testing
-
-### API & Debugging
-- Postman
-- REST API Testing
-- Chrome DevTools
-- Network tab debugging
-- Console log review
-
-### Automation
-- Selenium WebDriver
-- Python
-- Basic test automation structure
-
-### Collaboration
-- Jira
-- Notion
-- Agile/Scrum
-- Sentry issue monitoring
+- Real-world testing scenarios  
+- High-impact bug reporting (P0–P2)  
+- Regression testing approach  
+- API testing with Postman  
+- Basic automation using Selenium  
 
 ---
 
-## Portfolio Projects
+## 📂 Portfolio Projects
 
 | Project | Focus Area |
-|---|---|
-| [Billing Flow Testing](./projects/billing-flow-testing.md) | High-risk business flow |
-| [Regression Testing Strategy](./projects/regression-testing-strategy.md) | Release stability |
+|--------|------------|
+| [Billing Flow Testing](./projects/billing-flow-testing.md) | Revenue-critical flow |
+| [Regression Testing Strategy](./projects/regression-testing-strategy.md) | Stability across releases |
 | [API Testing with Postman](./projects/api-testing-postman.md) | Backend validation |
 | [Bug Report Samples](./projects/bug-report-samples.md) | Clear QA documentation |
-| [Selenium Login Automation](./automation/selenium-login-test.md) | Basic automation proof |
+| [Selenium Login Automation](./automation/selenium-login-test.md) | Automation basics |
+
+---
+
+## 🧠 How I Think as a QA Engineer
 
 ---
 
@@ -84,6 +51,15 @@ I don’t only test if a feature works. I also ask:
 - Is the error message clear enough for a normal user?
 
 This mindset helps me catch issues that may not be obvious during development but can affect real users in production.
+
+---
+
+## 📊 Impact & Approach
+
+- Identify critical issues before release (including revenue-blocking bugs)  
+- Ensure stable releases through structured regression testing  
+- Improve developer efficiency with clear, actionable bug reports  
+- Focus on real user behavior, not just expected flows  
 
 ---
 
