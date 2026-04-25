@@ -87,7 +87,8 @@ This mindset helps me catch issues that may not be obvious during development bu
 
 ---
 
-## Contact
+## 📫 Contact
 
-- LinkedIn: Add your LinkedIn URL here
-- Email: Add your email here
+- 🔗 LinkedIn: www.linkedin.com/in/otuekongqa
+- 📧 Email: otuekong.qa@gmail.com
+- - 🌍 Open to relocation
